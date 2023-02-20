@@ -1,3 +1,4 @@
+# Introduction
 While listening to the teachers and reading the assignment I made some quick notes of what I had to do. At the left are all the options of assignments. 
 
 ![](https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/requirements.png)
@@ -8,7 +9,7 @@ https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/skeleton.png
 
 I made a wireflow of the app I somewhat want to build. I hope I'll be able to make this completely.
 
-## The setup
+# My setup
 I wanted to build this using NodeJS, react and MongoDB.
 **However** after one and a half day I found out that I was not allowed to serve anything from the back-end nor that I could use NodeJs in general.
 
@@ -101,7 +102,7 @@ export function testFetch() {
 }
 ```
 
-### Struggles
+## Struggles
 I got stuck on several things. The first thing I tried to do was write out the fetch to a json file so that if a fetch has already been done on a specific query, you wouldn't have to fetch again. I haven't fully implemented this yet, but I managed to write with 'fs'. Only I got stuck because nodemon was constantly rebooting my server. After some struggling it turned out to be a change that naturally takes place because I create a file. as a result, nodemon restarts the server. You can fix this by creating a nodemon.json file and ignoring things in it like so
 ```JSON
 {
@@ -111,10 +112,10 @@ I got stuck on several things. The first thing I tried to do was write out the f
 }
 ```
 
-### The moment of sadness
+## The moment of sadness
 after that I made this I was told that I was not allowed to use NodeJS at all. luckily I could use the fetch I made but anything other than that was not usable for this project.
 
-## The setup #2
+# My setup #2
 
 To make the webcam work I had to use a build-in Javascript API called "Barcode Detection API"
 This api is able to read out multiple barcode formats.

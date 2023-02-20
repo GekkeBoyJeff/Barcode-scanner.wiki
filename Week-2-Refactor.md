@@ -60,7 +60,7 @@ import { loader } from './loader.js'
 import { updateUI } from './ui.js'
 ```
 
-## Start with adding content to the app.
+# Start with adding content to the app.
 I wasn't far enough with my application to start implementing everything in the lesson of this week yet. So I continued with my application. For a start I wanted to set up a good structure for my HTML.
 
 ```HTML

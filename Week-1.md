@@ -1,5 +1,3 @@
-# Week 1
-
 While listening to the teachers and reading the assignment I made some quick notes of what I had to do. At the left are all the options of assignments. 
 
 ![](https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/requirements.png)

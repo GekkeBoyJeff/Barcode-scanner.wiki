@@ -1,13 +1,12 @@
 # Week 1
-# Week 1
 
 While listening to the teachers and reading the assignment I made some quick notes of what I had to do. At the left are all the options of assignments. 
 
-![](./assets/requirements.png)
+![](https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/requirements.png)
 
 I chose the barcode scanner because I found it interesting to be able to make a barcode scanner. I immediatly wanted to make a diet app. which makes the assignment even harder because I want users to be able to sign up and sign in.
 
-![](./assets/skeleton.png)
+https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/skeleton.png
 
 I made a wireflow of the app I somewhat want to build. I hope I'll be able to make this completely.
 
@@ -16,7 +15,7 @@ I wanted to build this using NodeJS, react and MongoDB.
 **However** after one and a half day I found out that I was not allowed to serve anything from the back-end nor that I could use NodeJs in general.
 
 I did however ask ChatGPT how I could make this with NodeJS. just to get a general idea
-![](./assets/chatGptW1.png)
+![](https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/chatGptW1.png)
 It gave me a general idea on how to do it. I started the application. and set up the main.js back-end javascript file. I set 
 
 ```JS
@@ -130,7 +129,8 @@ I read the following ones:
 
 So after trying to use the Barcode Detection API I found many issues. most of them told me that the function was not supported anymore. 
 
-![](./assets/barcodeDetectorW1.png)
+![](https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/barcodeDetectorW1.png)
+
 
 After struggling for what felt like an eternity I started asking my teacher what to do. He hinted towards polyfill. After that I quickly made it work by linking polyfill with these scripts
 

@@ -350,6 +350,6 @@ _'Stone librande'_
 The application does not work on various devices. In fact, it only seems to work on Android phones and some Windows devices.
 Now after hours of debugging I found out that the 'BarcodeDetector' is not supported by many browsers. ![Click on this link for more information](https://developer.mozilla.org/en-US/docs/Web/API/BarcodeDetector#browser_compatibility)
 
-![](https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/barcodeCompatibility.png)
+[](https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/barcodeCompatibility.png)
 
 

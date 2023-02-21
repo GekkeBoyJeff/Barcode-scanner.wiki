@@ -173,9 +173,9 @@ Before             |  After
 :-------------------------:|:-------------------------:
 ![](https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/w2D1Before.png)  | ![](https://github.com/GekkeBoyJeff/Barcode-scanner/blob/main/assets/w2D1After.png) 
 
-## More visual changes
+# More visual changes
 
-### Black and white theme
+## Black and white theme
 
 home             |  scan
 :-------------------------:|:-------------------------:
@@ -222,7 +222,7 @@ I added custom properties, support for black and white theme and a max-width for
 }
 ```
 
-### Focus slider
+## Focus slider
 While setting up the theme I noticed that my camera at home sucks. it keeps losing focus. Because this might be a problem for others I thought I could implement a custom slider which changes the focus.
 
 ```JS
@@ -262,7 +262,7 @@ So based on what the minimum and maximum focusdistance is, I set the min and max
 
 This works but not on every browser and device. 
 
-### loading state
+## loading state
 After this I wanted to make a loading state for the video since it can take a while for the video to load.
 
 I did this by setting a variable named isLoading to true at the start.
@@ -326,7 +326,7 @@ section:nth-of-type(2) div:has(> .skeleton)::after {
 }
 ```
 
-## Refactor and Design
+# Refactor and Design
 Planning:
 - activity diagram
 
@@ -337,7 +337,7 @@ When I was working at Blizzard I was making UI flow diagrams and I noticed that 
 ``` 
 _'Stone librande'_
 
-### Stappenplan
+## Stappenplan
 1. Sketch all states of your SPA and create a WireFlow
 2. Add a swimlane with url/hash for the different states
 3. Add a swimlane for the Control Flow, use psuedo code for all modules and methods

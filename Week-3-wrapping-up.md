@@ -45,7 +45,7 @@ if it has a child it clears the image container.
 
 ## User feedback on scan
 
-![test](/main/assets/week3errorMessage.png)
+![](https://raw.githubusercontent.com/GekkeBoyJeff/Barcode-scanner/main/assets/week3errorMessage.png)
 
 While scanning a product I often got an empty result screen because the API could not find a product. To fix this I used the status-verbose code I received upon making a fetch and added that to my if-else in my then statement.
 
@@ -192,7 +192,7 @@ At first the ingredients were simply printed to the HTML as you can see on the l
 
 | Before                   | After                   |
 | ------------------------ | ----------------------- |
-| ![](w3ProductBefore.png) | ![](w3ProductAfter.png) |
+| ![](https://raw.githubusercontent.com/GekkeBoyJeff/Barcode-scanner/main/assets/w3ProductBefore.png) | ![](https://raw.githubusercontent.com/GekkeBoyJeff/Barcode-scanner/main/assets/w3ProductAfter.png) |
 
 On the right image you can see I adjusted the style a bit more by adding some colors and placing the items next to eachother.
 

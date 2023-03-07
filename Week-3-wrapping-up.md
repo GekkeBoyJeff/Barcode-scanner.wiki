@@ -45,7 +45,7 @@ if it has a child it clears the image container.
 
 ## User feedback on scan
 
-![](week3errorMessage.png)
+![](/main/assets/week3errorMessage.png)
 
 While scanning a product I often got an empty result screen because the API could not find a product. To fix this I used the status-verbose code I received upon making a fetch and added that to my if-else in my then statement.
 
